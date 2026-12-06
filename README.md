@@ -85,7 +85,7 @@ and compile all the sources that were downloaded.
 
 ## Install
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install mulle-container-debug and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install mulle-container-debug and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \
@@ -98,8 +98,6 @@ Install the requirements:
 
 | Requirements                                 | Description
 |----------------------------------------------|-----------------------
-| [mulle-c11](https://github.com/mulle-c/mulle-c11)             | 🔀 Cross-platform C compiler glue (and some cpp conveniences)
-| [mulle-buffer](https://github.com/mulle-c/mulle-buffer)             | ↗️  A growable C char array and also a stream - on stack and heap
 | [mulle-container](https://github.com/mulle-c/mulle-container)             | 🛄 Arrays, hashtables and a queue
 | [mulle-sprintf](https://github.com/mulle-core/mulle-sprintf)             | 🔢 An extensible sprintf function supporting stdarg and mulle-vararg
 

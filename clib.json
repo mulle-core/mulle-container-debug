@@ -68,8 +68,6 @@
       "src/set/pointer/mulle-pointerset-debug.h"
    ],
    "dependencies" : {
-      "mulle-c/mulle-c11": "*",
-      "mulle-c/mulle-buffer": "*",
       "mulle-c/mulle-container": "*",
       "mulle-core/mulle-sprintf": "*"
    }

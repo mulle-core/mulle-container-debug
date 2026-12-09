@@ -10,6 +10,7 @@
       repo="mulle-container-debug";
       homepage="https://github.com/mulle-core/mulle-container-debug";
       license="BSD-3-Clause";
+      version="0.1.6";
    };
    dependencies =
    (
